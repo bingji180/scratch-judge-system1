@@ -1,0 +1,22 @@
+{
+  "name": "scratch-judge",
+  "version": "2.0.0",
+  "description": "Scratch 3.0 评测机 - 无状态判题服务",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/test.judge.js",
+    "test:unit": "node test/test.replaceFirstAssignments.js"
+  },
+  "keywords": ["scratch", "judge", "oj"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "jszip": "^3.10.1",
+    "multer": "^2.1.1",
+    "scratch-storage": "^6.2.1",
+    "scratch-vm": "^5.0.300"
+  }
+}
